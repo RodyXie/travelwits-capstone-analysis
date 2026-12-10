@@ -1,0 +1,27 @@
+{
+  "intercom": {
+    "conversation_id": "conversation_id",
+    "created_at": "created_at",
+    "first_human_reply_at": "first_human_reply_at",
+    "closed_at": "closed_at",
+    "customer_confirmed": "customer_confirmed"
+  },
+  "jira": {
+    "ticket_id": "ticket_id",
+    "intercom_conversation_id": "intercom_conversation_id",
+    "created_at": "created_at",
+    "resolved_at": "resolved_at",
+    "summary": "summary",
+    "description": "description",
+    "comments": "comments",
+    "handoff_complete": "handoff_complete",
+    "troubleshooting_documented": "troubleshooting_documented",
+    "engineering_required": "engineering_required",
+    "resolution_verified": "resolution_verified"
+  },
+  "articles": {
+    "article_id": "article_id",
+    "title": "title",
+    "body": "body"
+  }
+}

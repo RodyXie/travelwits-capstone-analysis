@@ -1,0 +1,224 @@
+[
+  {
+    "source": "build_analysis_method_flow.py",
+    "stage": "Visualization",
+    "disposition": "Historical visual/report utility; private replay",
+    "sha256": "6c22567cd4a6e7947c2e8458c2cb14eb79154d832d9683a0ba8b797fe7c646e3"
+  },
+  {
+    "source": "build_client_visuals.py",
+    "stage": "Visualization",
+    "disposition": "Historical visual/report utility; private replay",
+    "sha256": "cc9406199ac59fe968c7a91b5f29552b867f813be85a86085b4d0a143e88cf0c"
+  },
+  {
+    "source": "build_conversation_jira_slope.py",
+    "stage": "Visualization",
+    "disposition": "Historical visual/report utility; private replay",
+    "sha256": "fbf983edc9380c2caff353c48ba844f61330797fa0d1f12295ecd5f83865036f"
+  },
+  {
+    "source": "build_hotel_recommendations_flow.py",
+    "stage": "Visualization",
+    "disposition": "Historical visual/report utility; private replay",
+    "sha256": "cfdeaa5ac51c280aa5f4848ad1fe860ef56c2c0b433010ede05064f940e949f9"
+  },
+  {
+    "source": "build_hotel_recommendations_simple.py",
+    "stage": "Visualization",
+    "disposition": "Historical visual/report utility; private replay",
+    "sha256": "8daeaebd3944b2d35a7d317e71acabcd03743cf9b7ccb8c70218cef2b722ae59"
+  },
+  {
+    "source": "build_phase1.py",
+    "stage": "Phase 1",
+    "disposition": "Refactored English pipeline: historical/phase1.py",
+    "sha256": "25b88d429a8d08019fd3c86015211c615fcb11171518a53be987d0f812ce0de8"
+  },
+  {
+    "source": "build_phase2_bingxin.py",
+    "stage": "Phase 2",
+    "disposition": "Refactored English baseline: historical/linkage.py",
+    "sha256": "49722357399fb9113bd881dee86670e73c264050aac2205b7757cfccc4168678"
+  },
+  {
+    "source": "build_priority_theme_donut.py",
+    "stage": "Visualization",
+    "disposition": "Historical visual/report utility; private replay",
+    "sha256": "93ff6fff49513b99e63b6233f1f2b13827c61c829990ff1a23b28554e058976c"
+  },
+  {
+    "source": "build_visualization_catalog.py",
+    "stage": "Visualization",
+    "disposition": "Historical visual/report utility; private replay",
+    "sha256": "335d2013a4c6d6efae5e0474ce4efcc46ab35f34f228a598da8cca14dab7596f"
+  },
+  {
+    "source": "outputs/kb_client_feedback_20261125/build_chinese_guide.py",
+    "stage": "Client deliverables",
+    "disposition": "Private communication/report utility; preserve original language",
+    "sha256": "d3fe79fccf3dae76f00ad93d4491f3f696b1ac12080adc4ce98b5cd42a833b5d"
+  },
+  {
+    "source": "outputs/kb_full_corpus_20261122/analyze.py",
+    "stage": "KB full corpus",
+    "disposition": "Refactored English pipeline: historical/corpus.py",
+    "sha256": "c50b01af8645566844be0fb11cb5fa9355a8c1ccc6cc52fdafbb30949785eddc"
+  },
+  {
+    "source": "outputs/kb_full_corpus_20261122/build_deliverables.py",
+    "stage": "KB full corpus",
+    "disposition": "Private report assembly; platform-specific conversion",
+    "sha256": "8dd56ba84921d49f969724d9edce178ecf36b6c795efb67bde16c1e09bb9ecee"
+  },
+  {
+    "source": "outputs/kb_full_corpus_20261122/figures.py",
+    "stage": "KB full corpus",
+    "disposition": "Original SVG helper; private replay",
+    "sha256": "4fd7d558faa2fd02e86f9a48b20fc4227c90f4ccf739e2bab89032b48e243cbe"
+  },
+  {
+    "source": "outputs/kb_full_corpus_20261122/review.py",
+    "stage": "KB full corpus",
+    "disposition": "Private manually assessed scene decisions; retain original",
+    "sha256": "b88d0eac881f8f135ae1c613b4b3035dac6e3d98c0a7522c8443fb22a5021a3f"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/build_final.py",
+    "stage": "KB final integration",
+    "disposition": "Earlier report version; archive locally",
+    "sha256": "1d8bb664f2b401acef16681d99fbdb1be7dc17beb634614d347ad3cc330997ef"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/build_formal_contents.py",
+    "stage": "KB final integration",
+    "disposition": "Latest report builder in supplied archive; private replay",
+    "sha256": "4bf89476d7c34b8097ef9d42396720304d9ca12534ae68f7c84c532717fa3d56"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/build_with_contents.py",
+    "stage": "KB final integration",
+    "disposition": "Earlier report version; archive locally",
+    "sha256": "ef502e2692182069c9290b204c66522fd5e7bc4ae128e8adf2a3ca7181e14e7e"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/integrate_data.py",
+    "stage": "KB final integration",
+    "disposition": "Private final case corrections and peer integration; clean aggregation, operations and priority modules in historical/",
+    "sha256": "e125cdbfb1c93ecc5d7266d4128e386cca601197971fefb85d4cc07926a855c2"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/prepare_appendices.py",
+    "stage": "KB final integration",
+    "disposition": "Historical source-rewrite utility; archive locally",
+    "sha256": "414f3f9b584d1982a874cde37e2c13c0e7e98280ed3341f48696e17afd4f91bd"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/refine_content.py",
+    "stage": "KB final integration",
+    "disposition": "Historical source-rewrite utility; archive locally",
+    "sha256": "f4ef49ec692aeb2894b7d22f2ce4849ae1201d99028881855be4ab0a9af4e366"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/refine_layout.py",
+    "stage": "KB final integration",
+    "disposition": "Historical source-rewrite utility; archive locally",
+    "sha256": "68fcd6fed303d5b00ca29a3863aac80bcbb7e6fc7b8b63d14b59e79c0d2c060c"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/report_appendices.py",
+    "stage": "KB final integration",
+    "disposition": "Private final appendix generation",
+    "sha256": "b4abffe0ffceb2b70f9b6c37087ae49c875e24b696cbe3875af9d66e09449cae"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/verify_contents.py",
+    "stage": "KB final integration",
+    "disposition": "Earlier PDF QA; archive locally",
+    "sha256": "ece3a0a5b590a8db6b6592684db6419936714a1709dae3fd87a6227149ec7813"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/verify_delivery.py",
+    "stage": "KB final integration",
+    "disposition": "Earlier PDF QA; archive locally",
+    "sha256": "0fa0cfd1ed329c8615badf9501d25bbd23840b291639935c930e05db212332b3"
+  },
+  {
+    "source": "outputs/kb_integrated_final_20261123/verify_formal_contents.py",
+    "stage": "KB final integration",
+    "disposition": "Final report QA; private replay",
+    "sha256": "986262be202b826ad18d1510d583cd0cbc95964a2383a6b2252f9ac2043bc2a2"
+  },
+  {
+    "source": "outputs/kb_jira_census_20261122/build_data.py",
+    "stage": "KB Jira census",
+    "disposition": "Private case decisions, evidence and codebook; retain original",
+    "sha256": "448f5443708618f08f313f83eca748d9c4b67739bc9cfca24e0543a57f8eb8fa"
+  },
+  {
+    "source": "outputs/kb_jira_census_20261122/build_report.py",
+    "stage": "KB Jira census",
+    "disposition": "Superseded report version; archive locally",
+    "sha256": "ce145e173445d8d0ff7ad2c1d658459aa469daaa18bd8b5ff0f262f7f516d1ec"
+  },
+  {
+    "source": "outputs/kb_jira_census_20261122/build_report_v2.py",
+    "stage": "KB Jira census",
+    "disposition": "Private census report generation",
+    "sha256": "18a63b1beac4b130be5b3f9f1653a2e9941e7dde0598fc7c539801e69e31cfbf"
+  },
+  {
+    "source": "outputs/kb_jira_census_20261122/report_appendices.py",
+    "stage": "KB Jira census",
+    "disposition": "Private census appendix generation",
+    "sha256": "8798760def559009d41bb87f750232c56a218a01dd4e4d47609f668f3a68c248"
+  },
+  {
+    "source": "outputs/kb_jira_census_20261122/retrieve.py",
+    "stage": "KB Jira census",
+    "disposition": "Refactored English exact retrieval: historical/retrieval.py",
+    "sha256": "537bd5d9a400dd53336e5df1da5f7735829190734d39faaa4d737b4d9290d2a6"
+  },
+  {
+    "source": "outputs/kb_meeting_manuscript_en_20261125/build_pdf.py",
+    "stage": "Client deliverables",
+    "disposition": "Private communication/report utility; preserve original language",
+    "sha256": "ac466533eb89a53681e214abec5cc3f90b35b55ba6a6017061b54be9e21f218f"
+  },
+  {
+    "source": "outputs/phase2_master/add_case_links.py",
+    "stage": "Phase 2",
+    "disposition": "Private evidence/report assembly; retain original",
+    "sha256": "47e2cd8f3c312eba5274f7ae47363f676f33ababc438d62c3f1afbd019540eb5"
+  },
+  {
+    "source": "outputs/phase2_master/build_report.py",
+    "stage": "Phase 2",
+    "disposition": "Private evidence/report assembly; retain original",
+    "sha256": "da45c7efd3e043af5f55f9dd5aa082a89000599e546a258f778c3ce6c5375217"
+  },
+  {
+    "source": "outputs/phase2_master/build_sprint_report.py",
+    "stage": "Phase 2",
+    "disposition": "Private evidence/report assembly; retain original",
+    "sha256": "7b3641b7ebc99b6ebb65dc11e1ebf74c37b57bc474158809348274276025009b"
+  },
+  {
+    "source": "outputs/phase2_master/complete_bingxin.py",
+    "stage": "Phase 2",
+    "disposition": "Private evidence/report assembly; retain original",
+    "sha256": "f2ace2b45abdea668aa5954efcf6a99496309b47f8cfa3bd22a3129913339f6c"
+  },
+  {
+    "source": "outputs/phase2_master/export_evidence_pdf.py",
+    "stage": "Phase 2",
+    "disposition": "Private evidence/report assembly; retain original",
+    "sha256": "154ed90792dd4e293b17a5d37e36e2551dca8b6f239041aa3baebf4f97c15bb8"
+  },
+  {
+    "source": "prepare_phase2_master.py",
+    "stage": "Phase 2",
+    "disposition": "Private case selection and master assembly; retain original",
+    "sha256": "7db3a1f7dbde54c3b9dfeb20bce7f5c2e21365b1f0652aeaab93b157329ebc61"
+  }
+]
