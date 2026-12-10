@@ -1,0 +1,559 @@
+{
+  "resolution_outcomes": {
+    "context": {
+      "conversations": 3785,
+      "jira_records": 276,
+      "subproblems_total": 305,
+      "included_subproblems": 297,
+      "included_parents": 270,
+      "duplicate_records": 4,
+      "internal_records": 2,
+      "linked_jira": 215,
+      "linked_conversations": 208,
+      "raw_exact_linked_conversations": 212,
+      "kb_pages": 456,
+      "all_closed": 2068,
+      "all_rated": 83,
+      "all_high": 80,
+      "mixed_workflow_conversations": 0,
+      "unlinked_conversations": 3573,
+      "outside_eligible_conversation_cohort": 3577
+    },
+    "summary": {
+      "All included": {
+        "subproblems": 297,
+        "parents": 270,
+        "outcomes": {
+          "Verified fix / correction": 42,
+          "Verified workaround": 9,
+          "Explanation / limitation": 79,
+          "Explicitly unresolved": 53,
+          "Insufficient evidence": 114
+        },
+        "fix": {
+          "n": 41,
+          "d": 235,
+          "rate": 0.17446808510638298
+        },
+        "workaround": {
+          "n": 9,
+          "d": 235,
+          "rate": 0.03829787234042553
+        },
+        "closed_gap": {
+          "n": 38,
+          "d": 93,
+          "rate": 0.40860215053763443
+        },
+        "communication": {
+          "n": 53,
+          "d": 83,
+          "rate": 0.6385542168674698
+        },
+        "followup": {
+          "n": 1,
+          "d": 99,
+          "rate": 0.010101010101010102
+        },
+        "follow_components": {
+          "Action documented": 93,
+          "Owner documented": 93,
+          "Next update documented": 1
+        },
+        "customer_success": {
+          "n": 11,
+          "d": 52,
+          "rate": 0.21153846153846154
+        },
+        "responses": {
+          "Explicit success": 11,
+          "Still experiencing an issue": 4,
+          "No explicit confirmation": 37
+        },
+        "rating_coverage": {
+          "n": 8,
+          "d": 208,
+          "rate": 0.038461538461538464
+        },
+        "high_rating": {
+          "n": 7,
+          "d": 8,
+          "rate": 0.875
+        },
+        "rating_distribution": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 7
+        },
+        "conversation_n": 208
+      },
+      "Hotel": {
+        "subproblems": 71,
+        "parents": 67,
+        "outcomes": {
+          "Verified fix / correction": 6,
+          "Verified workaround": 2,
+          "Explanation / limitation": 23,
+          "Explicitly unresolved": 13,
+          "Insufficient evidence": 27
+        },
+        "fix": {
+          "n": 6,
+          "d": 62,
+          "rate": 0.0967741935483871
+        },
+        "workaround": {
+          "n": 2,
+          "d": 62,
+          "rate": 0.03225806451612903
+        },
+        "closed_gap": {
+          "n": 13,
+          "d": 32,
+          "rate": 0.40625
+        },
+        "communication": {
+          "n": 17,
+          "d": 28,
+          "rate": 0.6071428571428571
+        },
+        "followup": {
+          "n": 0,
+          "d": 23,
+          "rate": 0.0
+        },
+        "follow_components": {
+          "Action documented": 23,
+          "Owner documented": 23,
+          "Next update documented": 0
+        },
+        "customer_success": {
+          "n": 2,
+          "d": 9,
+          "rate": 0.2222222222222222
+        },
+        "responses": {
+          "Explicit success": 2,
+          "Still experiencing an issue": 1,
+          "No explicit confirmation": 6
+        },
+        "rating_coverage": {
+          "n": 2,
+          "d": 55,
+          "rate": 0.03636363636363636
+        },
+        "high_rating": {
+          "n": 1,
+          "d": 2,
+          "rate": 0.5
+        },
+        "rating_distribution": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 1
+        },
+        "conversation_n": 55
+      },
+      "Air": {
+        "subproblems": 75,
+        "parents": 67,
+        "outcomes": {
+          "Verified fix / correction": 10,
+          "Verified workaround": 1,
+          "Explanation / limitation": 15,
+          "Explicitly unresolved": 21,
+          "Insufficient evidence": 28
+        },
+        "fix": {
+          "n": 10,
+          "d": 61,
+          "rate": 0.16393442622950818
+        },
+        "workaround": {
+          "n": 1,
+          "d": 61,
+          "rate": 0.01639344262295082
+        },
+        "closed_gap": {
+          "n": 8,
+          "d": 16,
+          "rate": 0.5
+        },
+        "communication": {
+          "n": 9,
+          "d": 13,
+          "rate": 0.6923076923076923
+        },
+        "followup": {
+          "n": 0,
+          "d": 25,
+          "rate": 0.0
+        },
+        "follow_components": {
+          "Action documented": 24,
+          "Owner documented": 24,
+          "Next update documented": 0
+        },
+        "customer_success": {
+          "n": 1,
+          "d": 10,
+          "rate": 0.1
+        },
+        "responses": {
+          "Explicit success": 1,
+          "Still experiencing an issue": 1,
+          "No explicit confirmation": 8
+        },
+        "rating_coverage": {
+          "n": 3,
+          "d": 52,
+          "rate": 0.057692307692307696
+        },
+        "high_rating": {
+          "n": 3,
+          "d": 3,
+          "rate": 1.0
+        },
+        "rating_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 3
+        },
+        "conversation_n": 52
+      },
+      "Booking management": {
+        "subproblems": 109,
+        "parents": 98,
+        "outcomes": {
+          "Verified fix / correction": 16,
+          "Verified workaround": 4,
+          "Explanation / limitation": 28,
+          "Explicitly unresolved": 12,
+          "Insufficient evidence": 49
+        },
+        "fix": {
+          "n": 16,
+          "d": 85,
+          "rate": 0.18823529411764706
+        },
+        "workaround": {
+          "n": 4,
+          "d": 85,
+          "rate": 0.047058823529411764
+        },
+        "closed_gap": {
+          "n": 13,
+          "d": 33,
+          "rate": 0.3939393939393939
+        },
+        "communication": {
+          "n": 19,
+          "d": 30,
+          "rate": 0.6333333333333333
+        },
+        "followup": {
+          "n": 1,
+          "d": 38,
+          "rate": 0.02631578947368421
+        },
+        "follow_components": {
+          "Action documented": 36,
+          "Owner documented": 36,
+          "Next update documented": 1
+        },
+        "customer_success": {
+          "n": 7,
+          "d": 28,
+          "rate": 0.25
+        },
+        "responses": {
+          "Explicit success": 7,
+          "Still experiencing an issue": 2,
+          "No explicit confirmation": 19
+        },
+        "rating_coverage": {
+          "n": 3,
+          "d": 75,
+          "rate": 0.04
+        },
+        "high_rating": {
+          "n": 3,
+          "d": 3,
+          "rate": 1.0
+        },
+        "rating_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 3
+        },
+        "conversation_n": 75
+      },
+      "Other / administration": {
+        "subproblems": 42,
+        "parents": 38,
+        "outcomes": {
+          "Verified fix / correction": 10,
+          "Verified workaround": 2,
+          "Explanation / limitation": 13,
+          "Explicitly unresolved": 7,
+          "Insufficient evidence": 10
+        },
+        "fix": {
+          "n": 9,
+          "d": 27,
+          "rate": 0.3333333333333333
+        },
+        "workaround": {
+          "n": 2,
+          "d": 27,
+          "rate": 0.07407407407407407
+        },
+        "closed_gap": {
+          "n": 4,
+          "d": 12,
+          "rate": 0.3333333333333333
+        },
+        "communication": {
+          "n": 8,
+          "d": 12,
+          "rate": 0.6666666666666666
+        },
+        "followup": {
+          "n": 0,
+          "d": 13,
+          "rate": 0.0
+        },
+        "follow_components": {
+          "Action documented": 10,
+          "Owner documented": 10,
+          "Next update documented": 0
+        },
+        "customer_success": {
+          "n": 1,
+          "d": 5,
+          "rate": 0.2
+        },
+        "responses": {
+          "Explicit success": 1,
+          "Still experiencing an issue": 0,
+          "No explicit confirmation": 4
+        },
+        "rating_coverage": {
+          "n": 0,
+          "d": 26,
+          "rate": 0.0
+        },
+        "high_rating": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "rating_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "conversation_n": 26
+      },
+      "Mixed workflows": {
+        "subproblems": 0,
+        "parents": 0,
+        "outcomes": {
+          "Verified fix / correction": 0,
+          "Verified workaround": 0,
+          "Explanation / limitation": 0,
+          "Explicitly unresolved": 0,
+          "Insufficient evidence": 0
+        },
+        "fix": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "workaround": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "closed_gap": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "communication": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "followup": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "follow_components": {
+          "Action documented": 0,
+          "Owner documented": 0,
+          "Next update documented": 0
+        },
+        "customer_success": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "responses": {
+          "Explicit success": 0,
+          "Still experiencing an issue": 0,
+          "No explicit confirmation": 0
+        },
+        "rating_coverage": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "high_rating": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "rating_distribution": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "conversation_n": 0
+      }
+    },
+    "type_summary": {
+      "Cancellation / refund": {
+        "subproblems": 17,
+        "outcomes": {
+          "Verified fix / correction": 3,
+          "Verified workaround": 1,
+          "Explanation / limitation": 7,
+          "Explicitly unresolved": 3,
+          "Insufficient evidence": 3
+        }
+      },
+      "Payment / invoicing": {
+        "subproblems": 18,
+        "outcomes": {
+          "Verified fix / correction": 4,
+          "Verified workaround": 0,
+          "Explanation / limitation": 6,
+          "Explicitly unresolved": 0,
+          "Insufficient evidence": 8
+        }
+      },
+      "Search / rates": {
+        "subproblems": 89,
+        "outcomes": {
+          "Verified fix / correction": 11,
+          "Verified workaround": 2,
+          "Explanation / limitation": 23,
+          "Explicitly unresolved": 21,
+          "Insufficient evidence": 32
+        }
+      },
+      "Traveler / profile data": {
+        "subproblems": 14,
+        "outcomes": {
+          "Verified fix / correction": 2,
+          "Verified workaround": 0,
+          "Explanation / limitation": 3,
+          "Explicitly unresolved": 3,
+          "Insufficient evidence": 6
+        }
+      },
+      "Access / configuration": {
+        "subproblems": 9,
+        "outcomes": {
+          "Verified fix / correction": 2,
+          "Verified workaround": 0,
+          "Explanation / limitation": 3,
+          "Explicitly unresolved": 1,
+          "Insufficient evidence": 3
+        }
+      },
+      "Content / communication": {
+        "subproblems": 37,
+        "outcomes": {
+          "Verified fix / correction": 6,
+          "Verified workaround": 0,
+          "Explanation / limitation": 12,
+          "Explicitly unresolved": 8,
+          "Insufficient evidence": 11
+        }
+      },
+      "Booking / ticketing": {
+        "subproblems": 59,
+        "outcomes": {
+          "Verified fix / correction": 8,
+          "Verified workaround": 3,
+          "Explanation / limitation": 12,
+          "Explicitly unresolved": 8,
+          "Insufficient evidence": 28
+        }
+      },
+      "Integration / other": {
+        "subproblems": 54,
+        "outcomes": {
+          "Verified fix / correction": 6,
+          "Verified workaround": 3,
+          "Explanation / limitation": 13,
+          "Explicitly unresolved": 9,
+          "Insufficient evidence": 23
+        }
+      }
+    }
+  },
+  "kb_gap_review": {
+    "stats": {
+      "raw_tickets": 276,
+      "eligible_tickets": 270,
+      "excluded_duplicates": 4,
+      "excluded_internal": 2,
+      "comments": 1769,
+      "kb_pages": 456,
+      "kb_spaces": {
+        "IKB": 370,
+        "KB": 86
+      },
+      "conversations": 3785,
+      "focused_cases": 32,
+      "screen_only": 244,
+      "historical_mapped": 3,
+      "historical_unmapped": 1,
+      "case_groups": {
+        "Existing guidance documented": 3,
+        "IKB reference not identifiable": 1,
+        "First-line guidance opportunity": 9,
+        "Guidance plus technical work": 7,
+        "Technical or supplier work": 10,
+        "Customer evidence outstanding": 2
+      },
+      "actions_by_priority": {
+        "P0": 3,
+        "P1": 11,
+        "P2": 1
+      },
+      "actions": 15,
+      "linked_jira": 219,
+      "matched_jira": 215,
+      "distinct_matched_threads": 212,
+      "start": "2026-03-09T15:49:42Z",
+      "end": "2026-09-04T20:00:10Z"
+    }
+  }
+}

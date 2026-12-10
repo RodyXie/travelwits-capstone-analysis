@@ -1,0 +1,20 @@
+{
+  "files": {
+    "product_issues.jsonl": {
+      "sha256": "bea929f3034075b0ce07b5720571bb49760c9529404e9cb72cc1f7686f7d7931",
+      "bytes": 1083352,
+      "records": 276
+    },
+    "kb_pages.jsonl": {
+      "sha256": "901c04468b4c0d32920975dc646bf18c2cf1342373abdfae3ac7c90b4bab4bed",
+      "bytes": 828327,
+      "records": 456
+    },
+    "conversations.jsonl": {
+      "sha256": "b808eb4d62d0ed343332acc4c401a65354fc790a5a8aa7fd4a2460329df7965b",
+      "bytes": 36961973,
+      "records": 3785
+    }
+  },
+  "note": "Source exports are supplied separately. SHA-256 also protects order-dependent recorded adjudications."
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "file": "pipelines/resolution_outcomes/full_analysis.py",
+    "original_file": "outputs/01a1897c-95d0-7310-8d09-040df440b276/full_analysis.py",
+    "original_sha256": "129e04107703843883034cc1d14ad7bb1772cde0c9cb4deae58bc8da570e5f83",
+    "handoff_sha256": "43eb951136965e211481501827aab52a72142ed099fe3465ddc4d6fc1a4df104",
+    "changes": "Portable paths and serialization compatibility"
+  },
+  {
+    "file": "pipelines/resolution_outcomes/full_report.py",
+    "original_file": "outputs/01a1897c-95d0-7310-8d09-040df440b276/full_report.py",
+    "original_sha256": "d5ea0eaf2e549fefb7f88b9cc55660e5dc821c8004fe97da1e67725855cb483b",
+    "handoff_sha256": "a5ca8904bdf8b368c0456aaff7c5256b68094e3a28ae622bbd9c4fb487416ec4",
+    "changes": "Portable paths and serialization compatibility"
+  },
+  {
+    "file": "pipelines/resolution_outcomes/full_workbook.mjs",
+    "original_file": "outputs/01a1897c-95d0-7310-8d09-040df440b276/full_workbook.mjs",
+    "original_sha256": "96a7e4020aaca57261e4b66e8a8efbe81d1045e095e25cdf98f1cc80760f3cdf",
+    "handoff_sha256": "3684bff43c80b06c0d023495b377259684d4c1e08eee6d505405ab78d47b3daa",
+    "changes": "Portable paths and serialization compatibility"
+  },
+  {
+    "file": "pipelines/kb_gap_review/prepare_review.py",
+    "original_file": "tmp/kb_gap_review_2026_11_23/prepare_review.py",
+    "original_sha256": "5a7c9d1324e601d2b80c0b1aa98336c1de2ded373171349a88eaae668bbef576",
+    "handoff_sha256": "52d4baa83529e8007a7419e6aa3e13d7a7ed23d4beb03b5df682ccd6fc841f67",
+    "changes": "Portable paths and serialization compatibility"
+  },
+  {
+    "file": "pipelines/kb_gap_review/build_analysis.py",
+    "original_file": "tmp/kb_gap_review_2026_11_23/build_analysis.py",
+    "original_sha256": "9f0adb4754bb3cf225099ab1db3c588ee4ede6715668e82c154a8d5b167ae611",
+    "handoff_sha256": "a12d3faaf225c9676210495ff4e7ece5b1594cfab5f7531707ce16e6c1cd86b7",
+    "changes": "Portable paths and serialization compatibility"
+  },
+  {
+    "file": "pipelines/kb_gap_review/build_report.py",
+    "original_file": "tmp/kb_gap_review_2026_11_23/build_report.py",
+    "original_sha256": "9600ab5b5682939a92c726906c53b214af78714d24b6ab6a46589ee1957a8f77",
+    "handoff_sha256": "79dab3299128233ce5741b308b8edecfe14c2a7ec7ebcb5bec6ab47032954f8a",
+    "changes": "Portable paths and serialization compatibility"
+  },
+  {
+    "file": "pipelines/kb_gap_review/build_workbook_fallback.py",
+    "original_file": "tmp/kb_gap_review_2026_11_23/build_workbook_fallback.py",
+    "original_sha256": "1171ddb1f79e0354bb53aabeb862612c833d4fd08cfaa35324e4aedd623ac9fe",
+    "handoff_sha256": "6b7a408e3feb1fa047b109199fc9059c7c9c8b69f89e274a4ce24bde97f66220",
+    "changes": "Portable paths; retain XML-incompatible source control characters as literal Unicode escapes"
+  },
+  {
+    "file": "pipelines/kb_gap_review/build_workbook.mjs",
+    "original_file": "tmp/kb_gap_review_2026_11_23/build_workbook.mjs",
+    "original_sha256": "38893bf49c769daf5d80dfbde089897cdf513dbdec061f7921df937a3546afcf",
+    "handoff_sha256": "a69004ee7fbf8fa944359d6243de23898fec49460209568ddf7f9929df7325bf",
+    "changes": "Portable paths and serialization compatibility"
+  },
+  {
+    "file": "pipelines/kb_gap_review/verify_outputs.py",
+    "original_file": "tmp/kb_gap_review_2026_11_23/verify_outputs.py",
+    "original_sha256": "1cd7a463d09b0437908f8566f625ea0efd8a8d2e35adf6dbc8e2984391904baa",
+    "handoff_sha256": "078ccb3f55ce2729d0c3a57a8d4eb0988ca07f19efc6f3da2b385c76172ef322",
+    "changes": "Portable paths and serialization compatibility"
+  }
+]

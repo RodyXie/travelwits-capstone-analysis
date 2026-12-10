@@ -1,0 +1,105 @@
+{
+  "checks": [
+    {
+      "script": "pipelines/resolution_outcomes/full_report.py",
+      "status": "passed"
+    },
+    {
+      "script": "pipelines/kb_gap_review/build_report.py",
+      "status": "passed"
+    },
+    {
+      "script": "pipelines/kb_gap_review/build_workbook_fallback.py",
+      "status": "passed"
+    },
+    {
+      "script": "pipelines/kb_gap_review/verify_outputs.py",
+      "status": "passed"
+    },
+    {
+      "output": "resolution_outcomes/TravelWits_Client_Review_EN.pdf",
+      "pages": 8,
+      "status": "passed"
+    },
+    {
+      "output": "kb_gap_review/TravelWits_KB_Gaps_and_Case_Analysis_EN.pdf",
+      "pages": 7,
+      "status": "passed"
+    },
+    {
+      "check": "Python syntax",
+      "status": "passed"
+    },
+    {
+      "check": "Changed-source guard",
+      "status": "passed"
+    },
+    {
+      "check": "English-only source and credential-pattern scan",
+      "files": 21,
+      "status": "passed"
+    },
+    {
+      "check": "Original JavaScript workbook builders",
+      "status": "syntax checked",
+      "runtime": "Optional @oai/artifact-tool dependency; Python and CSV paths verified separately"
+    }
+  ],
+  "source_records": {
+    "product_issues.jsonl": 276,
+    "kb_pages.jsonl": 456,
+    "conversations.jsonl": 3785
+  },
+  "baseline_checks": {
+    "resolution_outcomes": [
+      "context",
+      "summary",
+      "type_summary"
+    ],
+    "kb_gap_review": [
+      "stats"
+    ]
+  },
+  "csv_rows": {
+    "resolution_outcomes": {
+      "subproblems": 305,
+      "jira": 276,
+      "conversations": 3785,
+      "evidence": 1656,
+      "rubric_mapping": 10,
+      "review_sample": 22,
+      "metric_summary": 6
+    },
+    "kb_gap_review": {
+      "cases": 32,
+      "actions": 15,
+      "register": 276,
+      "jira_evidence": 2045,
+      "kb_library": 456
+    }
+  },
+  "kb_workbook_verification": {
+    "workbook_rows": {
+      "Summary": 44,
+      "Actions": 19,
+      "Case Analysis": 36,
+      "Ticket Register": 280,
+      "Jira Evidence": 2049,
+      "KB Library": 460,
+      "Read Me": 55
+    },
+    "all_2045_jira_text_cells_verified": true,
+    "all_456_kb_text_cells_verified": true,
+    "summary_formulas_and_caches_verified": 19,
+    "native_chart_source_and_color_verified": true,
+    "pdf_pages": 7,
+    "xml_control_characters_escaped_in_cells": [
+      "Jira Evidence!E55"
+    ],
+    "case_count": 32,
+    "actions": 15,
+    "raw_screening_count": 276,
+    "contextual_review_count": 32,
+    "screening_only_count": 244
+  }
+}

@@ -1,0 +1,20 @@
+# Client source exports and generated files are provided separately.
+/data/*
+!/data/README.md
+/outputs/
+/archive/
+*.jsonl
+*.pdf
+*.xlsx
+*.png
+*.pptx
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
