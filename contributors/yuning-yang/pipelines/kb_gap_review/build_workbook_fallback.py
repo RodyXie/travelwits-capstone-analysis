@@ -1,9 +1,4 @@
-"""Preserve full source text when the bundled artifact XLSX export traps in WASM.
-
-The artifact builder authored and recalculated the workbook; both full export
-and an unformatted full-source export failed with a WASM signature mismatch.
-This fallback supplies the unavailable full-corpus XLSX serialization.
-"""
+"""Generate the KB review workbook from the saved analysis JSON."""
 import collections
 import os
 import re

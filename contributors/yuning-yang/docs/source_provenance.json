@@ -3,8 +3,8 @@
     "file": "pipelines/resolution_outcomes/full_analysis.py",
     "original_file": "outputs/01a1897c-95d0-7310-8d09-040df440b276/full_analysis.py",
     "original_sha256": "129e04107703843883034cc1d14ad7bb1772cde0c9cb4deae58bc8da570e5f83",
-    "handoff_sha256": "43eb951136965e211481501827aab52a72142ed099fe3465ddc4d6fc1a4df104",
-    "changes": "Portable paths and serialization compatibility"
+    "handoff_sha256": "d0511a3eb14849a21242c68d8cf5c6aba0ea57241afb68d92b16e85f46739780",
+    "changes": "Portable paths and serialization compatibility; remove internal development notes"
   },
   {
     "file": "pipelines/resolution_outcomes/full_report.py",
@@ -45,8 +45,8 @@
     "file": "pipelines/kb_gap_review/build_workbook_fallback.py",
     "original_file": "tmp/kb_gap_review_2026_11_23/build_workbook_fallback.py",
     "original_sha256": "1171ddb1f79e0354bb53aabeb862612c833d4fd08cfaa35324e4aedd623ac9fe",
-    "handoff_sha256": "6b7a408e3feb1fa047b109199fc9059c7c9c8b69f89e274a4ce24bde97f66220",
-    "changes": "Portable paths; retain XML-incompatible source control characters as literal Unicode escapes"
+    "handoff_sha256": "b5a33088d389cb0c35ee7da665509e9a272686e41f8d6b64fdcd8715e6b24d10",
+    "changes": "Portable paths; retain XML-incompatible source control characters as literal Unicode escapes; remove internal development notes"
   },
   {
     "file": "pipelines/kb_gap_review/build_workbook.mjs",

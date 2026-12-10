@@ -43,6 +43,11 @@
       "check": "Original JavaScript workbook builders",
       "status": "syntax checked",
       "runtime": "Optional @oai/artifact-tool dependency; Python and CSV paths verified separately"
+    },
+    {
+      "check": "Client-facing development notes",
+      "status": "passed",
+      "resolution_analysis_json_unchanged": true
     }
   ],
   "source_records": {

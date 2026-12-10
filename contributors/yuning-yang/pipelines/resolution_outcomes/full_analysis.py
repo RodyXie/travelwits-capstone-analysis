@@ -314,7 +314,7 @@ unlinked_checked={
 for line,(assessment,note) in unlinked_checked.items():
  c=CS[line-1]
  assert not JCON.get(c['conversation_id'])
- data['review_sample'].append({'Record':'CONV-L'+str(line),'Conversation ID':c['conversation_id'],'Review purpose':'Targeted check of unlinked scope, metadata and confirmation boundaries','Current assessment':assessment,'Evidence to inspect':note,'Source location':'conversations.jsonl L'+str(line),'Independent reviewer':'','Reviewer decision':'','Reviewer evidence / correction':'','Review status':'Pending independent review; targeted same-assistant source check completed'})
+ data['review_sample'].append({'Record':'CONV-L'+str(line),'Conversation ID':c['conversation_id'],'Review purpose':'Targeted check of unlinked scope, metadata and confirmation boundaries','Current assessment':assessment,'Evidence to inspect':note,'Source location':'conversations.jsonl L'+str(line),'Independent reviewer':'','Reviewer decision':'','Reviewer evidence / correction':'','Review status':'Pending independent review'})
 data['review_sample']=[{**{k:r[k] for k in ['Record','Conversation ID','Review purpose','Current assessment','Evidence to inspect','Source location']},'Reviewer 1':'','Reviewer 1 decision':'','Reviewer 1 evidence':'','Reviewer 2':'','Reviewer 2 decision':'','Reviewer 2 evidence':'','Agreed assessment':'','Review status':'Pending two-person review'} for r in data['review_sample']]
 (OUT/'full_analysis.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
 print(json.dumps({'context':context,'screening':data['screening'],'types':data['type_summary']},ensure_ascii=False,indent=2))
